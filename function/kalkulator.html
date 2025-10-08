@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+        function tambah(a, b) {
+    return a + b;
+}
+
+function kurang(a, b) {
+    return a - b;
+}
+
+function kali(a, b) {
+    return a * b;
+}
+
+function bagi(a, b) {
+    if (b === 0) {
+        return "Error: tidak bisa dibagi 0";
+    }
+    return a / b;
+}
+
+
+function kalkulator(pilihan, a, b) {
+    if (pilihan == "1") {
+        console.log("Hasilnya = " + tambah(a, b));
+    } else if (pilihan == "2") {
+        console.log("Hasilnya = " + kurang(a, b));
+    } else if (pilihan == "3") {
+        console.log("Hasilnya = " + kali(a, b));
+    } else if (pilihan == "4") {
+        console.log("Hasilnya = " + bagi(a, b));
+    } else {
+        console.log("Pilihan tidak valid!");
+    }
+}
+
+
+let pilihan = prompt("Masukkan pilihan (1=tambah, 2=kurang, 3=kali, 4=bagi):");
+let a = Number(prompt("Masukkan angka pertama:"));
+let b = Number(prompt("Masukkan angka kedua:"));
+
+kalkulator(pilihan, a, b);
+    </script>
+</body>
+</html>

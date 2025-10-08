@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // Fungsi luas segitiga
+  function luasSegitiga(alas, tinggi) {
+    return 0.5 * alas * tinggi;
+  }
+
+  // Fungsi keliling lingkaran
+  function kelilingLingkaran(r) {
+    return 2 * 22/7 * r; 
+  }
+
+  // Fungsi cek prima
+  function cekPrima(n) {
+    if (n <= 1) return false;
+    for (let i = 2; i < n; i++) {
+      if (n % i === 0) return false;
+    }
+    return true;
+  }
+
+  // Menu
+  let menu = prompt("Pilih menu:\n1. Luas Segitiga\n2. Keliling Lingkaran\n3. Cek Bilangan Prima");
+
+  if (menu == "1") {
+    let a = +prompt("Masukkan alas:");
+    let t = +prompt("Masukkan tinggi:");
+    alert("Luas segitiga = " + luasSegitiga(a, t));
+  } 
+  else if (menu == "2") {
+    let r = +prompt("Masukkan jari-jari:");
+    alert("Keliling lingkaran = " + kelilingLingkaran(r));
+  } 
+  else if (menu == "3") {
+    let n = +prompt("Masukkan bilangan:");
+    if (cekPrima(n)) {
+      alert(n + " adalah bilangan prima");
+    } else {
+      alert(n + " bukan bilangan prima");
+    }
+  } 
+  else {
+    alert("Menu tidak ada!");
+  }
+    </script>
+</body>
+</html>
